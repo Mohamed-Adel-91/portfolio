@@ -10,7 +10,7 @@ use Maatwebsite\Excel\Concerns\WithMapping;
 class ContactUsExport implements FromQuery, WithHeadings, WithMapping
 {
 
-    public function query()
+    public function query(): \Illuminate\Database\Eloquent\Builder
     {
         return ContactRequest::query();
     }
